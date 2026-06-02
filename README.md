@@ -1,4 +1,3 @@
-readme file for it https://github.com/amancodexz/food-menuCard
 🍽️ Food Menu Card
 
 A modern and responsive Food Menu Card UI built using HTML & CSS.
